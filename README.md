@@ -2,7 +2,7 @@
 
 Predict the Winning Probability of an IPL Match in Real-Time
 
-🔗 Repository: MasterSailor10/ipl_win_probability_predictor_s
+🔗 Repository: ExWhyZed00/Ipl-win-probablity-predictor
 
 🚀 Overview
 
@@ -14,7 +14,7 @@ The IPL Win Probability Predictor is a machine learning-based web application de
 
 📂 Project Structure
 
-ipl_win_probability_predictor_s/ │── templates/ # HTML templates for web app
+Ipl_win_probability_predictor/ │── templates/ # HTML templates for web app
 │── app.py # Flask web application
 │── matches.csv # Dataset containing past IPL match data
 │── pipe.pkl # Trained ML model pipeline
@@ -26,7 +26,7 @@ ipl_win_probability_predictor_s/ │── templates/ # HTML templates for web a
 
 1️⃣ Clone the Repository
 
-git clone https://github.com/MasterSailor10/ipl_win_probability_predictor_s.git cd ipl_win_probability_predictor_s
+git clone https://github.com/ExWhyZed00/Ipl-win-probablity-predictor.git cd Ipl_win_probability_predictor
 
 2️⃣ Create & Activate Virtual Environment (Optional but Recommended)
 
@@ -60,4 +60,4 @@ Contributions are welcome! Feel free to fork this repository, create feature bra
 
 This project is licensed under the MIT License – free to use and modify.
 
-📬 Contact 👤 Siddhartha Singh 📧 10mastergaming10@gmail.com 🔗 https://www.linkedin.com/in/siddhartha1010/
+📬 Contact 👤 Akansh Harlalka 📧 akanshharlalka@yahoo.com 🔗 https://www.linkedin.com/in/akansh-harlalka-4771b9275/
